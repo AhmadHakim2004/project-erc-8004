@@ -5,6 +5,8 @@ from strands import Agent
 from strands_tools import calculator, current_time
 import tools as tools_module
 from strands.models.anthropic import AnthropicModel
+# remember to: pip install 'strands-agents[ollama]' if using ollama
+# from strands.models.ollama import OllamaModel
 from dotenv import load_dotenv
 from prompt import SYSTEM_PROMPT
 
@@ -25,6 +27,15 @@ model = AnthropicModel(
     }
 )
 
+# ollama_model = OllamaModel(
+#     host="http://localhost:11434",
+#     model_id="qwen3.5:4b",
+#     temperature=0.7,
+#     keep_alive="10m",
+#     stop_sequences=["###", "END"],
+#     options={"top_k": 40}
+# )
+
 def load_custom_tools():
     return list(tools_module.TOOL_REGISTRY)
 
@@ -34,6 +45,7 @@ def run_agent(message):
 
 agent = Agent(
     model=model,
+    # model=ollama_model,
     system_prompt=SYSTEM_PROMPT,
     tools=[calculator, current_time, *load_custom_tools()],
 )

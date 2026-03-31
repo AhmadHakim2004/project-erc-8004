@@ -32,3 +32,19 @@ coverage/
 .vscode/
 
 a2a-samples/
+
+# for contract
+# Compiler files
+erc-8004/cache/
+erc-8004/out/
+
+# Ignores development broadcast logs
+!erc-8004/broadcast
+erc-8004/broadcast/*/31337/
+erc-8004/broadcast/**/dry-run/
+
+# Docs
+erc-8004/docs/
+
+# Dotenv file
+erc-8004/.env

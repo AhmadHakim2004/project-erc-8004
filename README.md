@@ -74,4 +74,3 @@ Open the local Vite URL, usually `http://localhost:5173`.
 - Contract code should stay under `erc-8004/`.
 - Commit `.env.example`, never commit real `.env` files.
 - Put shared code in a dedicated shared module only when multiple services actually use it.
->>>>>>> c9da093 (init commit)

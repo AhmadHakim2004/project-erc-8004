@@ -6,6 +6,7 @@ from strands_tools import calculator, current_time
 import tools as tools_module
 from strands.models.anthropic import AnthropicModel
 from dotenv import load_dotenv
+from prompt import SYSTEM_PROMPT
 
 load_dotenv(Path(__file__).with_name(".env"))
 
@@ -33,5 +34,6 @@ def run_agent(message):
 
 agent = Agent(
     model=model,
+    system_prompt=SYSTEM_PROMPT,
     tools=[calculator, current_time, *load_custom_tools()],
 )

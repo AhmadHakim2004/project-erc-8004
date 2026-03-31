@@ -1,0 +1,31 @@
+{
+  "name": "quickstart-resources",
+  "version": "1.0.0",
+  "description": "A repository of servers and clients from the following Model Context Protocol tutorials:\r - [Quickstart](https://modelcontextprotocol.io/quickstart) – a simple MCP weather server\r - [Building MCP clients](https://modelcontextprotocol.io/tutorials/building-a-client) – an LLM-powered chatbot MCP client",
+  "main": "index.js",
+  
+  "type": "module",
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/modelcontextprotocol/quickstart-resources.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/modelcontextprotocol/quickstart-resources/issues"
+  },
+  "homepage": "https://github.com/modelcontextprotocol/quickstart-resources#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}

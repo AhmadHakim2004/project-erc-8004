@@ -1,0 +1,32 @@
+.DS_Store
+
+# Local notes and scratch files
+note
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Contract/tooling outputs
+out/
+artifacts/
+cache/
+coverage/
+
+# Editor files
+.idea/
+.vscode/

@@ -270,3 +270,6 @@ Switch between modes by changing the `instruction=` argument in `root_agent` at 
 | `10004` | Offline Content Planner D (not started in demo) |
 
 ---
+
+## AI Use
+AI was used throughout this project, there's no clear distinction between what's AI code and what's not as most files have a mix of both.

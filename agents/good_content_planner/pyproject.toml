@@ -1,0 +1,24 @@
+[project]
+name = "good-content-planner"
+version = "0.1.0"
+description = "Content planner agent for A2A demo"
+requires-python = ">=3.10"
+dependencies = [
+    "a2a-sdk[http-server,sqlite]>=0.3.3",
+    "click>=8.2.0",
+    "httpx>=0.28.1,<1.0",
+    "packaging>=24.0",
+    "google-adk>=1.0.0",
+    "python-dotenv>=1.1.0",
+    "uvicorn>=0.34.2",
+]
+
+[tool.uv]
+prerelease = "allow"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

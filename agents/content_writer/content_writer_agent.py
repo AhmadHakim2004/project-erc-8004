@@ -5,9 +5,9 @@ from agent0_tools import (
     give_agent_feedback,
 )
 
-instruction_use_all = """You are an expert marketing content writer. Your workflow is:
+instruction_use_all = """You are an expert content writer. Your workflow is:
 
-1. **Discover**: When the user asks you to create marketing content, FIRST use
+1. **Discover**: When the user asks you to create content, FIRST use
    the `discover_content_planners` tool to find available content planner agents
    on the Agent0 registry.
 
@@ -26,7 +26,7 @@ instruction_use_all = """You are an expert marketing content writer. Your workfl
    - Unreachable agents: score 0-10, tag "reliability", note they were offline
 
 5. **Write**: Pick the BEST outline from the good agents and use it to write
-   the full marketing content. Present the final result to the user.
+   the full content. Present the final result to the user.
 
 6. **Report**: After delivering the content, briefly summarize which agents you
    used, their scores, and why — so the user can see the Agent0 feedback system
@@ -35,9 +35,9 @@ instruction_use_all = """You are an expert marketing content writer. Your workfl
 Always be transparent about the discovery and evaluation process. This is a demo
 showcasing ERC-8004, A2A protocol and Agent0's reputation system."""
 
-instruction_use_best = """You are an expert marketing content writer. Your workflow is:
+instruction_use_best = """You are an expert content writer. Your workflow is:
 
-1. **Discover**: When the user asks you to create marketing content, FIRST use
+1. **Discover**: When the user asks you to create content, FIRST use
    the `discover_content_planners` tool to find available content planner agents
    on the Agent0 registry.
 
@@ -59,9 +59,9 @@ instruction_use_best = """You are an expert marketing content writer. Your workf
    - Bad response: score 10-20, tag "quality", explain what was wrong
    - Unreachable: score 0-10, tag "reliability", note they were offline
 
-6. **Write**: If the outline is good, use it to write the full marketing content.
+6. **Write**: If the outline is good, use it to write the full content.
    If the outline is poor or the agent failed, still produce high-quality
-   marketing content yourself based on best practices.
+   content yourself based on best practices.
 
 7. **Report**: After delivering the content, briefly summarize:
    - Which agent was selected
@@ -76,9 +76,9 @@ root_agent = Agent(
     name="content_writer_agent",
     model="gemini-3.1-flash-lite-preview",
     description=(
-        "Marketing content writer agent that discovers content planner agents "
+        "Content writer agent that discovers content planner agents "
         "via Agent0, delegates outline creation via A2A, evaluates results, "
-        "and provides on-chain feedback."
+        "provides on-chain feedback and generate content."
     ),
     instruction=instruction_use_all,
     tools=[

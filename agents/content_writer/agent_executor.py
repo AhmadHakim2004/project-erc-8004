@@ -58,7 +58,7 @@ class ContentWriterExecutor(AgentExecutor):
                     status=TaskStatus(
                         state=TaskState.TASK_STATE_WORKING,
                         message=new_agent_text_message(
-                            "Discovering content planner agents and creating your marketing content..."
+                            "Discovering content planner agents and creating your content..."
                         ),
                     ),
                 )
@@ -96,7 +96,7 @@ class ContentWriterExecutor(AgentExecutor):
                     task_id=context.task_id,
                     context_id=context.context_id,
                     artifact=new_text_artifact(
-                        name="marketing_content", text=response_text
+                        name="content", text=response_text
                     ),
                 )
             )

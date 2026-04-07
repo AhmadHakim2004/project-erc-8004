@@ -88,16 +88,16 @@ def _get_sdk_with_signer() -> SDK:
 
 
 def discover_content_planners() -> str:
-    """Discover content planner agents registered on Agent0.
+    """Discover content planner agents.
 
-    Searches the Agent0 registry for active agents that have A2A skills
+    Searches the registry for active agents that have A2A skills
     related to content planning. Returns a list of agents with their IDs,
     names, descriptions, and reputation scores.
 
     Returns:
         JSON string with list of discovered agents.
     """
-    _log("🔍", CYAN, "AGENT0 DISCOVERY — Searching for content planner agents...",
+    _log("🔍", CYAN, "AGENT DISCOVERY — Searching for content planner agents...",
          'Querying 8004Scan REST API for active agents with A2A skills.')
 
     url = (
@@ -118,7 +118,7 @@ def discover_content_planners() -> str:
 
         filtered_agents = []
         for agent in items:
-            if str(agent.get("token_id")) == os.getenv("CLIENT_AGENT_TOKEN_ID", "2650"):
+            if str(agent.get("token_id")) == os.getenv("CLIENT_AGENT_TOKEN_ID", "2717"):
                 continue  # skip self
 
             agent_info = {

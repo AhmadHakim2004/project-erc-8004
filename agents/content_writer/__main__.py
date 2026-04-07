@@ -22,7 +22,7 @@ load_dotenv(interpolate=True)
 @click.option("--port", default=10000)
 def main(host, port):
 
-    agent_name = "Marketing Content Writer Agent"
+    agent_name = "Content Writer Agent"
 
     agent_card = AgentCard(
         name=agent_name,
@@ -39,16 +39,15 @@ def main(host, port):
         ],
         skills=[
             AgentSkill(
-                id="marketing_content_writer",
-                name="Creates marketing content",
+                id="content_writer",
+                name="Creates content",
                 description=(
-                    "Creates full marketing content by discovering content planner "
+                    "Creates full content by discovering content planner "
                     "agents via Agent0, delegating outline creation via A2A, "
                     "evaluating results, and providing on-chain feedback."
                 ),
-                tags=["marketing", "content", "writing", "a2a", "agent0"],
+                tags=["content", "writing", "a2a"],
                 examples=[
-                    "Create a marketing campaign for a new eco-friendly water bottle",
                     "Write a product launch blog post for a fitness app",
                     "Create social media content for a coffee brand",
                 ],

@@ -1,8 +1,10 @@
 # A2A + Agent0 Demo
 
+https://drive.google.com/file/d/1PPK43V0g8ITawCFOtxnZ2s9GXV8YJWN1/view?usp=sharing
+
 A live demonstration of decentralised agent-to-agent collaboration built on the [A2A protocol](https://google.github.io/A2A/) and [Agent0](https://agent0.ai/) on-chain registry.
 
-A **Marketing Content Writer** agent discovers available **Content Planner** agents from the Agent0 on-chain registry, delegates outline creation to them over A2A, evaluates the quality of each response, submits on-chain reputation feedback via ERC-8004, then uses the best outline to write finished marketing content — all visible in a browser-based chat UI.
+A **Content Writer** agent discovers available **Content Planner** agents from the Agent0 on-chain registry, delegates outline creation to them over A2A, evaluates the quality of each response, submits on-chain reputation feedback via ERC-8004, then uses the best outline to write finished content — all visible in a browser-based chat UI.
 
 ## Prerequisites
 
@@ -137,7 +139,7 @@ The process takes ~2 minutes (waiting for Sepolia confirmations). You should see
 
 ```
 ============================================================
-Registering: Marketing Content Writer Agent
+Registering: Content Writer Agent
   A2A URL: http://localhost:10000
 ============================================================
   Uploading registration to IPFS and registering on-chain...
@@ -207,7 +209,6 @@ Navigate to **http://localhost:8000** in your browser.
 1. The endpoint field is pre-filled with `http://localhost:10000` (the content writer).
 2. Click **Connect** to load the agent card.
 3. Type a content request and press **Send** — for example:
-   - *"Create a marketing campaign for a new eco-friendly water bottle"*
    - *"Write a product launch blog post for a fitness app"*
 4. Watch the agent discover planners, delegate, evaluate, give on-chain feedback, and return finished content.
 

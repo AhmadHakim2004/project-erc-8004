@@ -55,9 +55,9 @@ def get_sdk(private_key) -> SDK:
 
 AGENTS = [
     {
-        "name": "Marketing Content Writer Agent",
+        "name": "Content Writer Agent",
         "description": (
-            "Marketing content writer that discovers content planner agents, "
+            "Content writer that discovers content planner agents, "
             "delegates outline creation via A2A, evaluates results, and provides feedback."
         ),
         "a2a_url": "http://localhost:10000",
@@ -105,7 +105,7 @@ def register_all():
         print(f"{'='*60}")
 
         try:
-            sdk_used = client_sdk if agent_def["name"] == "Marketing Content Writer Agent" else sdk
+            sdk_used = client_sdk if agent_def["name"] == "Content Writer Agent" else sdk
             agent = sdk_used.createAgent(
                 name=agent_def["name"],
                 description=agent_def["description"],
@@ -175,7 +175,7 @@ def update_all():
         print(f"{'='*60}")
 
         try:
-            agent = client_sdk.loadAgent(agent_id) if agent_def["name"] == "Marketing Content Writer Agent" else sdk.loadAgent(agent_id)
+            agent = client_sdk.loadAgent(agent_id) if agent_def["name"] == "Content Writer Agent" else sdk.loadAgent(agent_id)
 
             # Remove OASF endpoint if present (leftover from addSkill calls)
             try:

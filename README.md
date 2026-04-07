@@ -23,7 +23,6 @@ A **Content Writer** agent discovers available **Content Planner** agents from t
 
 ```bash
 git clone <repo-url>
-cd d21-proj-ah
 ```
 
 ### 2. Configure environment variables
